@@ -1,0 +1,265 @@
+/*
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    color: #2c3e50;
+}
+
+form {
+    width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+label {
+    font-weight: bold;
+    color: #34495e;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 80px;
+    resize: none;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+input[type="submit"], input[type="reset"] {
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #28a745;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+input[type="reset"] {
+    background-color: #dc3545;
+    color: white;
+}
+
+input[type="reset"]:hover {
+    background-color: #c82333;
+}
+    */
+/* Background with animated gradient */
+
+
+
+
+
+
+
+
+
+
+/* ================= ROOT (LIGHT THEME DEFAULT) ================= */
+:root {
+    --bg-gradient: linear-gradient(-45deg, #6a11cb, #2575fc, #00c6ff, #0072ff);
+    --form-bg: rgba(255, 255, 255, 0.2);
+    --text-color: #2c3e50;
+    --label-color: #34495e;
+    --input-bg: rgba(255, 255, 255, 0.95);
+    --input-text: #000;
+    --border-color: rgba(0,0,0,0.1);
+
+    --submit-bg: linear-gradient(135deg, #00c853, #64dd17);
+    --reset-bg: linear-gradient(135deg, #ff1744, #ff5252);
+
+    --shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* ================= DARK THEME ================= */
+.dark-mode {
+    --bg-gradient: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #000000);
+    --form-bg: rgba(0, 0, 0, 0.6);
+    --text-color: #ffffff;
+    --label-color: #dddddd;
+    --input-bg: rgba(255, 255, 255, 0.08);
+    --input-text: #ffffff;
+    --border-color: rgba(255,255,255,0.2);
+
+    /* Brighter buttons in dark mode */
+    --submit-bg: linear-gradient(135deg, #00ff87, #60efff);
+    --reset-bg: linear-gradient(135deg, #ff416c, #ff4b2b);
+
+    --shadow: 0 10px 40px rgba(0,0,0,0.8);
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background: var(--bg-gradient);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    margin: 0;
+    padding: 0;
+    transition: all 0.4s ease;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ================= HEADING ================= */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+/* ================= FORM ================= */
+form {
+    width: 420px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 16px;
+    background: var(--form-bg);
+    backdrop-filter: blur(12px);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    transition: 0.3s;
+}
+
+/* ================= LABEL ================= */
+label {
+    font-weight: 600;
+    color: var(--label-color);
+}
+
+/* ================= INPUTS ================= */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    outline: none;
+    font-size: 14px;
+    background: var(--input-bg);
+    color: var(--input-text);
+    transition: all 0.3s ease;
+}
+
+/* Focus effect */
+input:focus, select:focus, textarea:focus {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+/* Placeholder */
+::placeholder {
+    color: #aaa;
+}
+
+/* ================= BUTTONS ================= */
+input[type="submit"], input[type="reset"] {
+    width: 48%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Submit */
+input[type="submit"] {
+    background: var(--submit-bg);
+    color: white;
+}
+
+/* Reset */
+input[type="reset"] {
+    background: var(--reset-bg);
+    color: white;
+}
+
+/* Hover */
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+/* ================= TOGGLE SWITCH ================= */
+.toggle-container {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 30px;
+}
+
+.switch {
+    position: relative;
+    width: 50px;
+    height: 25px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    background: #ccc;
+    border-radius: 25px;
+    inset: 0;
+    transition: 0.4s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    height: 19px;
+    width: 19px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+input:checked + .slider {
+    background: #111;
+}
+
+input:checked + .slider::before {
+    transform: translateX(24px);
+}
